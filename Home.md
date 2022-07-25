@@ -10,3 +10,9 @@ This repository serves as an outlook of the work carried out to find the trends 
 * Deployment
 * Conclusion
 
+** Team Members**
+1. Ajuma Abah (MSc Data Science)
+2. Oluwatoyin Ibitoye (MSc Data Science)
+3. Chinwendu Ezikeanyi (MSc Data Science)
+4. Adeniyi Agbaje (MSc Data Science)
+
